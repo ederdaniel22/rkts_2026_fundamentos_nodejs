@@ -1,0 +1,71 @@
+/*
+  - Criar usuários
+  - Listar usuários
+  - Editar usuários
+  - Deletar usuários
+
+  Métodos HTTP:
+  - GET: Buscar uma informação do servidor
+  - POST: Criar uma nova informação no servidor
+  - PUT: Atualizar um pacote de informações existente no servidor
+  - PATCH: Atualizar uma informação única ou especifica existente no servidor
+  - DELETE: Deletar uma informação existente no servidor
+
+  - HTTP 
+  - Métodos HTTP
+  - URL
+
+  JSON: JavaScript Object Notation
+  Cabeçalhos: (Requisição/ Resposta) => Metadados 
+  (Informações sobre a requisição ou resposta)
+
+  Stateless: O servidor não mantém o estado do cliente entre as requisições. Cada requisição é independente e o servidor não tem conhecimento de requisições anteriores.
+
+  Stateful: O servidor mantém o estado do cliente entre as requisições. O servidor tem conhecimento de requisições anteriores e pode usar essas informações para personalizar as respostas.
+
+  HTTP Status Codes:
+  - 200: OK
+  - 201: Created
+  - 400: Bad Request
+  - 401: Unauthorized
+  - 403: Forbidden
+  - 404: Not Found
+  - 500: Internal Server Error
+  https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Status 
+
+  Respostas Informativas (100 – 199)
+  Respostas bem-sucedidas (200 – 299)
+  Mensagens de redirecionamento (300 – 399)
+  Respostas de erro do cliente (400 – 499)
+  Respostas de erro do servidor (500 – 599)
+*/
+// Query parameters: parametros enviados no próprio corpo da requisição
+// http://localhost:3333/users?userId=1. Depois da interrogação são 
+// query parameters, ou seja, parâmetros de consulta. Eles são usados para 
+// enviar informações adicionais.
+
+// userId  é a chave do parâmetro e 1 é o valor do parâmetro. Você pode ter 
+// vários parâmetros de consulta, separados por &. Por exemplo: 
+// http://localhost:3333/users?userId=1&active=true. Nesse caso, temos dois 
+// parâmetros de consulta: userId com valor 1 e active com valor true.
+
+// Usamos query parameters para filtrar ou modificar a resposta da requisição. 
+// Por exemplo, se quisermos obter apenas os usuários ativos, podemos usar o 
+// parâmetro de consulta active=true. O servidor pode então usar esse parâmetro
+// para retornar apenas os usuários ativos.
+
+// URL stateful: http://localhost:3333/users/1. Nesse caso, 1 é um parâmetro 
+// de rota, que é parte da URL. Ele é usado para identificar um recurso 
+// específico. 
+// Por exemplo, se quisermos obter o usuário com ID 1, podemos usar a URL 
+// http://localhost:3333/users/1. O servidor pode então usar esse parâmetro de 
+// rota para retornar as informações do usuário com ID 1.
+
+// Route parameters: parâmetros não nomeados que fazem parte da URL. 
+// Eles são usados para identificar um recurso específico.
+
+// Request body: dados enviados no corpo da requisição. Eles são usados para 
+// enviar informações adicionais, como dados de um formulário ou um arquivo. 
+// Por exemplo, se quisermos criar um novo usuário, podemos enviar os dados do 
+// usuário no corpo da requisição usando o método POST. O servidor pode então 
+// usar esses dados para criar um novo usuário.

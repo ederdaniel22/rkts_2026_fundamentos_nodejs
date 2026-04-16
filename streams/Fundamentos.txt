@@ -1,0 +1,40 @@
+/* 
+Fundamentos de Streams em Node.js 
+
+Obter e ler pequenos pedaços de dados, em vez de esperar o arquivo 
+inteiro ser carregado na memória.
+
+Exemplos: Netflix & Spotify
+
+Enquanto o arquivo está sendo lido, já está sendo processado, ou seja, 
+o usuário pode começar a assistir ou ouvir antes do arquivo inteiro 
+ser carregado.
+
+Streams são objetos que permitem ler dados de uma fonte ou escrever dados para um destino de maneira contínua. 
+Existem quatro tipos principais de streams em Node.js:
+- Readable: Streams que permitem ler dados de uma fonte.
+- Writable: Streams que permitem escrever dados para um destino.
+- Duplex: Streams que permitem ler e escrever dados.
+- Transform: Streams que permitem transformar dados enquanto são lidos ou escritos.
+
+Toda porta de rede, arquivo ou processo em Node.js é uma stream.
+
+/* Buffer é uma classe global do Node.js que representa uma sequência de bytes. 
+Ele é usado para manipular dados binários, como arquivos, imagens, ou qualquer 
+tipo de dado que não seja texto. O console.log vai apresentar no terminal a
+representação binária. Para converter para json, use JSON.parse(buf.toString()) 
+streams são uma abstração para ler ou escrever dados de forma contínua. 
+Eles são usados para lidar com grandes volumes de dados, como arquivos ou 
+conexões de rede, sem precisar carregar tudo na memória de uma vez. Existem 
+quatro tipos principais de 
+streams: Readable (para leitura), Writable (para escrita), Duplex (para leitura 
+e escrita) e Transform (para transformar os dados enquanto eles são lidos 
+ou escritos).
+
+Chunks são pedaços de dados que são processados em partes, em vez de serem 
+carregados completamente na memória. Isso é especialmente útil para lidar com 
+grandes volumes de dados, como arquivos ou fluxos de rede, onde carregar tudo de uma vez pode ser ineficiente ou até mesmo impossível devido a limitações de memória. Os chunks permitem que os dados sejam processados em partes, o que pode melhorar o desempenho e reduzir o uso de memória.
+
+Pipes são um método que conecta a saída de um stream à entrada de outro stream. Eles permitem que os dados fluam de um stream para outro de forma eficiente, sem a necessidade de armazenar tudo na memória. Por exemplo, você pode usar pipes para ler dados de um arquivo e escrevê-los em outro arquivo, ou para ler dados de uma conexão de rede e processá-los em tempo real.
+*/
+*/
